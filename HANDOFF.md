@@ -49,6 +49,7 @@ See "Proposed runs" in the backlog (D-014, D-011 – both wait for the user's an
 
 ## Latest entries
 - 2026-11-22: Repo set up according to agent rules v1.14; F-001 and F-009 built and pushed. First deploy run: tests + build OK, publishing blocked until Pages is enabled (F-010).
+- 2026-12-10: Site and GitHub access work again (on 2026-11-28 the site gave 404 and GitHub refused the agent; cause not known to the agent). Monthly data update has run.
 - 2026-11-23: "Kör A": B-015 fixed – trails and orbits drawn relative to the camera (high/low precision).
 - 2026-11-23: "Kör A och B": F-012 (Hour/s) and F-013 (planet corrections + detailed data near planets) built.
 - 2026-11-22: Pages enabled by the user; site published and checked (F-010).
